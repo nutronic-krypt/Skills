@@ -1,0 +1,3 @@
+interface:
+  display_name: "Subscription and spend audit"
+  short_description: "a clear list of every recurring charge, with keep / cancel / ask-me recommendations."

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Social Media Post Writer"
+  short_description: "generates platform-specific social posts (linkedin, twitter/x, instagram) from a brief or product description."

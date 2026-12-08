@@ -1,0 +1,3 @@
+interface:
+  display_name: "Inbox triage"
+  short_description: "an inbox where only messages that need a person reach you, each with a ready draft reply."

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Travel planner"
+  short_description: "trip options compared side by side: times, total price with fees, and change rules, ready for you to book."

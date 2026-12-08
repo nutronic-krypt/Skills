@@ -1,0 +1,3 @@
+interface:
+  display_name: "Weekly business report"
+  short_description: "one page every friday: the numbers that matter, what moved and why, with links."

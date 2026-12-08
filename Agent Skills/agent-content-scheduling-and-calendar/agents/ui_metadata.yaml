@@ -1,0 +1,3 @@
+interface:
+  display_name: "Content scheduling and calendar"
+  short_description: "a content calendar that stays full, with each post approved before it is scheduled."

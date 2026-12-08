@@ -1,0 +1,3 @@
+interface:
+  display_name: "Social inbox and DM triage"
+  short_description: "comments and direct messages sorted daily, with draft replies for the ones that need you."

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Research Briefing Builder"
+  short_description: "searches the web and compiles a structured research briefing with sources, key findings, and takeaways."

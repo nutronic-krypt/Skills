@@ -1,0 +1,3 @@
+interface:
+  display_name: "Email Triage Agent"
+  short_description: "automatically reads, classifies, and prioritizes incoming emails by urgency and topic using gmail mcp."

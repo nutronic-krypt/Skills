@@ -1,0 +1,3 @@
+interface:
+  display_name: "Weekly Planner Agent"
+  short_description: "connects calendar and tasks to auto-generate a prioritized weekly schedule with time blocks."

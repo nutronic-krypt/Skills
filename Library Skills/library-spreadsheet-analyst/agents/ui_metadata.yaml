@@ -1,0 +1,3 @@
+interface:
+  display_name: "Spreadsheet Analyst"
+  short_description: "upload a csv or spreadsheet and get a narrative analysis with trends, anomalies, and recommendations."

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Meeting notes to follow-ups"
+  short_description: "every meeting ends with clear actions, owners and a follow-up draft."

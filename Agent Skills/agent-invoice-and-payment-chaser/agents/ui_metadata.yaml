@@ -1,0 +1,3 @@
+interface:
+  display_name: "Invoice and payment chaser"
+  short_description: "overdue invoices are spotted early and chased politely, without the bot ever touching money."

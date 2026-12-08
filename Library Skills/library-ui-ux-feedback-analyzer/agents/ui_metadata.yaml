@@ -1,0 +1,3 @@
+interface:
+  display_name: "UI/UX Feedback Analyzer"
+  short_description: "upload a screenshot of any ui and get structured ux feedback covering usability, hierarchy, and accessibility."

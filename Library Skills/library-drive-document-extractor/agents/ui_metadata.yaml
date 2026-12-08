@@ -1,0 +1,3 @@
+interface:
+  display_name: "Drive Document Extractor"
+  short_description: "search and extract structured data from google drive files using natural language queries."

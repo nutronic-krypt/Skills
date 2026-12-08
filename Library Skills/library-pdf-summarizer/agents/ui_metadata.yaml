@@ -1,0 +1,3 @@
+interface:
+  display_name: "PDF Summarizer"
+  short_description: "upload any pdf and get a structured summary with key points and action items."
